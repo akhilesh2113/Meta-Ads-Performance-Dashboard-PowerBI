@@ -7,6 +7,7 @@ campaigns, ad types, audiences, and geographies.
 ## 📈 Project Overview
 
 Built on a simulated Meta Ads dataset 
+<img width="1267" height="723" alt="Image" src="https://github.com/user-attachments/assets/9501d3eb-71c8-44ec-ae30-c10161c6c2e1" />
 
 
 ## 🛠️ Tools & Technologies
