@@ -59,9 +59,7 @@ than me since you're looking at the live filters.)*
 3. Refresh data (point to the CSVs in `/data` if prompted)
 
 ## 🙌 Acknowledgements
-Built while learning Power BI through a guided project by 
-[Data Tutorials] — the data model and KPI 
-framework followed the tutorial's BRD, and I customized the DAX measures, theme 
-(monochrome brand-blue palette), and layout refinements myself.
+This project was developed for educational and portfolio purposes using a publicly available Meta Ads sample dataset. The dashboard demonstrates Power BI, Power Query, DAX, data modeling, and marketing analytics techniques, and does not represent actual business data.
 
-**Built by:** [Akhilesh Pratap Singh]
+**Thankyou**
+[Akhilesh Pratap Singh]
